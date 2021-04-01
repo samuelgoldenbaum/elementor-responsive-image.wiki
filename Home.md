@@ -1,1 +1,3 @@
-Welcome to the elementor-responsive-image wiki!
+# Elementor Responsive Image Wiki
+
+[Widget Configuration](https://github.com/samuelgoldenbaum/elementor-responsive-image/wiki/Widget-Configuration)
