@@ -1,4 +1,11 @@
 # Configuration
+
+* [Content Tab](#content-tab)
+
+* [Style Tab](#style-tab)
+
+* [Advanced Tab](#advanced-tab)
+
 ## Content Tab
 
 <img src="https://raw.githubusercontent.com/wiki/samuelgoldenbaum/elementor-responsive-image/images/screenshot-1.png" width="300px" />
@@ -134,3 +141,19 @@ Options:
 _Requires the `Tag` control is set to `picture.`_
 
 ***
+
+## Style Tab
+
+<img src="https://raw.githubusercontent.com/wiki/samuelgoldenbaum/elementor-responsive-image/images/style-tab.png" width="300px" />
+
+### Image
+
+***
+
+#### Title
+
+***
+
+## Advanced Tab
+
+<img src="https://raw.githubusercontent.com/wiki/samuelgoldenbaum/elementor-responsive-image/images/advanced-tab.png" width="300px" />
