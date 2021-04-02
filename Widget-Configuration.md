@@ -146,14 +146,12 @@ _Requires the `Tag` control is set to `picture.`_
 
 <img src="https://raw.githubusercontent.com/wiki/samuelgoldenbaum/elementor-responsive-image/images/style-tab.png" width="300px" />
 
-### Image
-
-***
-
-#### Title
+See the [existing Elementor Image Style Options](https://elementor.com/help/image-widget/)
 
 ***
 
 ## Advanced Tab
 
 <img src="https://raw.githubusercontent.com/wiki/samuelgoldenbaum/elementor-responsive-image/images/advanced-tab.png" width="300px" />
+
+See the [existing Elementor Image Advanced Options](https://elementor.com/help/advanced-tab/)
