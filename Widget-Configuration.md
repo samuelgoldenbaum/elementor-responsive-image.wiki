@@ -1,14 +1,17 @@
 ## Configuration
 ### Content Tab
+
+
+
 **Title** - The title attribute that is applied to the image.
 
-Supports dynamic values.
+Supports [dynamic values](https://elementor.com/help/dynamic-tags-pro/). _*Elementor Pro Required_
 
 ***
 
 **Alt Text** - The `alt` attribute that is applied to the image.
 
-Supports dynamic values.
+Supports [dynamic values](https://elementor.com/help/dynamic-tags-pro/). _*Elementor Pro Required_
 
 ***
 
@@ -36,7 +39,7 @@ Options:
 
 **Caption** - Add a [figcaption](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure) element within a [figure](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure) tag. 
 
-Supports dynamic values. 
+Supports [dynamic values](https://elementor.com/help/dynamic-tags-pro/). _*Elementor Pro Required_
 
 _Requires the `Tag` control is set to `picture.`_
 
@@ -44,13 +47,13 @@ _Requires the `Tag` control is set to `picture.`_
 
 **Link** - Allows the image to be wrapped in a hyperlink tag. 
 
-Supports dynamic values.
+Supports [dynamic values](https://elementor.com/help/dynamic-tags-pro/). _*Elementor Pro Required_
 
 ***
 
 **Mobile Image** - The image to display for mobile resolutions. **This image is required.**
 
-Supports dynamic values.
+Supports [dynamic values](https://elementor.com/help/dynamic-tags-pro/). _*Elementor Pro Required_
 
 ***
 
@@ -68,7 +71,7 @@ _Requires the `Tag` control is set to `picture.`_
 
 **Tablet Image** - The image to display for tablet resolutions.
 
-Supports dynamic values.
+Supports [dynamic values](https://elementor.com/help/dynamic-tags-pro/). _*Elementor Pro Required_
 
 ***
 
@@ -86,7 +89,7 @@ _Requires the `Tag` control is set to `picture.`_
 
 **Desktop Image** - The image to display for desktop resolutions.
 
-Supports dynamic values.
+Supports [dynamic values](https://elementor.com/help/dynamic-tags-pro/). _*Elementor Pro Required_
 
 ***
 
